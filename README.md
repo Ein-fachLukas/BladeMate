@@ -50,7 +50,7 @@ A monthly calendar shows when you shaved. Tap a day to open a shave or add a mis
 ### Widgets that fit your phone
 Five widgets in eight shapes, resizable from tiny to full width. They detect your system and adapt to One UI, Pixel, Nothing OS, HyperOS and ColorOS.
 
-![BladeMate widgets in five system styles](docs/widgets.png)
+![BladeMate widgets in five system styles](docs/widgets_en.png)
 
 ### And more
 - Quick settings tile to start or log a shave
@@ -117,7 +117,7 @@ Ideas, bug reports and pull requests are welcome.
 
 The original code is open source under the [MIT licence](LICENSE). It does not cover the device pictures and trademarks of Philips or the third-party parts listed below.
 
-BladeMate is an independent project. It is not made by, affiliated with or endorsed by Philips. Philips and OneBlade are trademarks of Koninklijke Philips N.V. The device pictures (`device_*.webp`, `widget_preview_*.webp`, `docs/widgets.png` and app screenshots) show Philips products, the rights belong to Philips.
+BladeMate is an independent project. It is not made by, affiliated with or endorsed by Philips. Philips and OneBlade are trademarks of Koninklijke Philips N.V. The device pictures (`device_*.webp`, `widget_preview_*.webp`, `docs/widgets*.png` and app screenshots) show Philips products, the rights belong to Philips.
 
 Bluetooth identifiers from [philips_shaver](https://github.com/mtheli/philips_shaver) (MIT), Figtree typeface (OFL), Lucide icons (ISC), Haze (Apache 2.0). Licence texts for the first three are in [`lizenzen/`](lizenzen).
 
