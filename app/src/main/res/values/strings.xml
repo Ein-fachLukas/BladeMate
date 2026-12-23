@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">BladeMate</string>
+    <string name="widget_overview">Overview</string>
+    <string name="widget_overview_text">Battery, blade and start button</string>
+    <string name="widget_shape">Shape</string>
+    <string name="widget_shape_text">One value in eight shapes</string>
+    <string name="widget_bar">Bar</string>
+    <string name="widget_bar_text">Slim, fits anywhere</string>
+    <string name="widget_large">Everything</string>
+    <string name="widget_large_text">With blades, week and last shave</string>
+    <string name="widget_blades">Blades</string>
+    <string name="widget_blades_text">Tap to pick the next one</string>
+    <string name="widget_settings">Customise widget</string>
+    <string name="tile_shave">Start shave</string>
+</resources>

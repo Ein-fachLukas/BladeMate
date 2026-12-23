@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_overview">Übersicht</string>
+    <string name="widget_overview_text">Akku, Klinge und Startknopf</string>
+    <string name="widget_shape">Form</string>
+    <string name="widget_shape_text">Ein Wert in acht Formen</string>
+    <string name="widget_bar">Leiste</string>
+    <string name="widget_bar_text">Schmal, passt überall hin</string>
+    <string name="widget_large">Alles</string>
+    <string name="widget_large_text">Mit Klingen, Woche und letzter Rasur</string>
+    <string name="widget_blades">Klingen</string>
+    <string name="widget_blades_text">Antippen wählt die nächste</string>
+    <string name="widget_settings">Widget anpassen</string>
+    <string name="tile_shave">Rasur starten</string>
+</resources>
